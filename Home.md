@@ -2,6 +2,6 @@ The plot below shows the breaking yield of a sample of wires (California Fine Wi
 
 [[images/WireBreakingHistogram.jpg|Wire breaking stresses|width=500px]]
 
-The plot below shows the total elastic strain of a set of wires. Colored circles show individual wires.  Black points with uncertainties show spread across the sample.  The first plot shows all data and averages, the second shows the averages only.  Stretched lengths were measured with 1mm resolution.  
+The plot below shows the total elastic strain of a set of wires. Colored circles show individual wires.  Black points with uncertainties show spread across the sample.  The first plot shows all data and averages, the second shows the averages only.  Stretched lengths were measured with 1mm resolution, and the total length of wire was 2.7m (1.35m each direction).  The cross sectional area of this wire is pi*(d/2)^2=3.14e-8 m^2.  Given that a load of 18lbs (80.062N) induces a stretch of 10 mm (0.01m), the we can estimate the Young modulus of this wire using the formula E = (F/A)/(deltaL/L), as E=693 GPa.  This wire is made of Stainless Steel 302, which according to various web sources has Young's modulus of 180-200 GPa.  We thus conclude this wire is not stretching as much as one would expect, and hence perhaps that the tension is not being transmitted across the corner piece of the fixture.
 
 [[images/StretchVsTension_AllData.jpg|Wire breaking stresses|width=350px]][[images/StetchLengthVsTension.jpg|Wire breaking stresses|width=350px]]
