@@ -13,4 +13,4 @@ The plot below shows the calculated deflection vs tension per wire at 28 kV/cm f
 
 The plots on this page were made with this ipython notebook:
 
-[Mesh Deformation plotting notebook](ipynbs/MeshDeflection.ipynb)
+[Mesh Deformation plotting notebook](ipynbs/MeshDeformations.ipynb)
