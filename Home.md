@@ -4,4 +4,8 @@ Here are links to some content:
 
 [[Wire Stretch and Breaking Tests]] 
 
-[[Mothership Drawings]]
+[[Magic Posts]]
+
+[[Mothership]]
+
+[[Wire Field Simulations]]
