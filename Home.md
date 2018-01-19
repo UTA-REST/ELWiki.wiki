@@ -1,2 +1,2 @@
 Welcome to the ELWiki wiki!
-[[images/WireBreakingHistogram.jpg| This image]]
+[[images/WireBreakingHistogram.jpg|Wire breaking stresses|width=200]]
