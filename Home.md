@@ -4,8 +4,10 @@ Here are links to some content:
 
 [[Wire Stretch and Breaking Tests]] 
 
-[[Magic Posts]]
+[Mesh Deformation]]
 
 [[Mothership Design]]
 
 [[Wire Field Simulations]]
+
+[[Magic Posts]]
