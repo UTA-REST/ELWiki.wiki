@@ -2,6 +2,6 @@ The plot below shows the breaking yield of a sample of wires (California Fine Wi
 
 [[images/WireBreakingHistogram.jpg|Wire breaking stresses|width=500px]]
 
-The plot below shows the total elastic strain of a set of wires. Colored circles show individual wires.  Black points with uncertainties show spread across the sample.  The first plot shows all data and averages, the second shows the averages only.  Stretched lengths were measured with 1mm resolution.
+The plot below shows the total elastic strain of a set of wires. Colored circles show individual wires.  Black points with uncertainties show spread across the sample.  The first plot shows all data and averages, the second shows the averages only.  Stretched lengths were measured with 1mm resolution.  
 
 [[images/StretchVsTension_AllData.jpg|Wire breaking stresses|width=350px]][[images/StetchLengthVsTension.jpg|Wire breaking stresses|width=350px]]
