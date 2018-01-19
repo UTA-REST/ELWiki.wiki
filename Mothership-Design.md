@@ -3,5 +3,5 @@ The mothership test stand was designed by Leslie in collaboration with Prentex.
 
 Here are the customer approved drawings and solid model from Prentex:
 
-[Mothership PDF](Drawings/MothershipDrawing.pdf)
-[Mothership STEP](Drawings/Mothership.STEP)
+[Mothership PDF](Drawings/MothershipDrawing.PDF)
+[Mothership STEP](Drawings/MothershipDrawing.STEP)
