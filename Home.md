@@ -1,2 +1,2 @@
 Welcome to the ELWiki wiki!
-![The image](ThisImage)
+[[ThisImage.png| This image]]
