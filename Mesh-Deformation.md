@@ -4,5 +4,5 @@ Mesh deformation calculations were undertaken and cross-checked with LZ collabor
 
 Here are deformation plots for NEXT-100 and NEXT-500, respectively:
 
-[[images/NEXT-100TensionsCloseup.png|NEXT100Deformations|width=600px]]
-[[images/NEXT-500TensionsCloseup.png|NEXT100Deformations|width=600px]]
+[[images/NEXT100TensionsCloseup.png|NEXT100Deformations|width=600px]]
+[[images/NEXT500TensionsCloseup.png|NEXT100Deformations|width=600px]]
