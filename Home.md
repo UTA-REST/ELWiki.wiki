@@ -6,6 +6,6 @@ Here are links to some content:
 
 [[Magic Posts]]
 
-[[Mothership]]
+[[Mothership Design]]
 
 [[Wire Field Simulations]]
