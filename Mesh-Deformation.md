@@ -9,7 +9,7 @@ Here are deformation plots for NEXT-100 and NEXT-500, respectively:
 
 The plot below shows the calculated deflection vs tension per wire at 28 kV/cm for a NEXT-100 style mesh (1.2 m diameter frame) and wire spacings 2mm (600 wires) and 5mm (120 wires).
 
-[[images/DeflectionVsTension.png|DeflectionVsTension|width=600px]]
+[[images/DeflectionVsTension1.png|DeflectionVsTension|width=600px]]
 
 The plots on this page were made with this ipython notebook:
 
