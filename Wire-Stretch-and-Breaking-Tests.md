@@ -9,11 +9,11 @@ As with the plot above, the plot below shows the breaking yield of the same samp
 
 The plot below shows the total elastic strain of a set of wires. Colored circles show individual wires.  Black points with uncertainties show spread across the sample.  The first plot shows all data and averages, the second shows the averages only.  Stretched lengths were measured with 1mm resolution, and the total length of wire was 2.7m (1.35m each direction).  The cross sectional area of this wire is pi*(d/2)^2=3.14e-8 m^2.  Given that a load of 18lbs (80.062N) induces a stretch of 10 mm (0.01m), the we can estimate the Young modulus of this wire using the formula E = (F/A)/(deltaL/L), as E=693 GPa.  This wire is made of Stainless Steel 302, which according to various web sources has Young's modulus of 180-200 GPa.  We thus conclude this wire is not stretching as much as one would expect, and hence perhaps that the tension is not being fully transmitted across the corner piece of the fixture.
 
-[[images/StretchVsTension_AllData.jpg|Wire breaking stresses|width=350px]][[images/StetchLengthVsTension.jpg|Wire breaking stresses|width=350px]]
+[[images/StretchVsTension_AllData.jpg|Wire breaking stresses|width=350px]][[images/StetchLengthVsTension.jpg|Wire breaking stresses|width=375px]]
 
 The plots below are the results of stretch tests done using both versions of the wire stretch tests. The average Young's Modulus for both of these versions were 247.49 GPa for the horizontal and 154.01 GPa for the vertical test. While both of these numbers are significantly better than earlier tests, they are still very different. It is thought that the difference comes from friction in the cathode fixture prototype, which will exist in the actual experiment when the wires are being tensioned.
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Stretch%20Test%20Comparison.jpg|Wire breaking stresses|width=500px]]
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Stretch%20Test%20Comparison.jpg|Wire breaking stresses|width=650px]]
 
 
 
