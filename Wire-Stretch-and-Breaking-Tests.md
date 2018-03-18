@@ -15,6 +15,8 @@ As with the breaking tests, a vertical and horizontal setup was made to observe 
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Stretch%20Test%20Comparison.jpg|Wire breaking stresses|width=650px]]
 
+The plots above compare the elasticity of the same wire in both a horizontal and vertical orientation. The vertical test is closest to ideal conditions, while the horizontal test is closer to the conditions that will be used in the actual experiment. Though the elasticity of the wire under horizontal conditions is not ideal, it is still linear, meaning that overtensioning could be a viable solution to this problem.
+
 EXPERIMENT:
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Set%20Piece%20Front%20View.jpg|Cathode Set-piece Prototype|width=500px]]
@@ -30,6 +32,12 @@ Since only one cathode frame prototype was available, for the horizontal test th
 The wire was looped under a second pulley, which was then connected with a much thicker wire to the handle of the bucket used to hold the weights used to perform the experiment. This allows us to attach the weighted bucket to the wire without creating any crimps or weak points in the wire, though it does divide the load between both sides of the wire. After passing under the pulley, the wire is led back up to the prototype cathode frame and secured with a set screw. The wire was originally looped several times around the handle of the bucket, but this formed a significantly weaker point than at the set screw due to crimping, leading to the wire snapping at much lower weights than with the pulley set up. Once the breaking tests were done, this looping was used to more accurately measure the stretching as it didn't split the load in two.
 
 RESONANCE STUFF TO GO HERE:
+
+Because of the discrepancy between the vertical and horizontal stretch tests, a method to accurately measure the tension between the cathode setpieces is needed. By sending an alternating current through the wire, which will be over a magnet, and then sweeping the frequency to find where the wire visibly resonates, we can measure how much tension is between the cathode setpieces relative to what we are actually loading the bucket with. In this way we can still accurately tension the wire to the appropriate levels even though the setpiece provides non-trivial friction.
+
+PICTURE OF IRL SETUP
+
+PICTURE OF PLOT
 
 RESULTS:
 
