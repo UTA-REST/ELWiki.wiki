@@ -15,7 +15,7 @@ As with the breaking tests, a vertical and horizontal setup was made to observe 
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Stretch%20Test%20Comparison.jpg|Wire breaking stresses|width=650px]]
 
-The plots above compare the elasticity of the same wire in both a horizontal and vertical orientation. The vertical test is closest to ideal conditions, while the horizontal test is closer to the conditions that will be used in the actual experiment. Though the elasticity of the wire under horizontal conditions is not ideal, it is still linear, meaning that overtensioning could be a viable solution to this problem.
+The plot above compares the elasticity of the same wire in both a horizontal and vertical orientation. The vertical test is closest to ideal conditions, while the horizontal test is closer to the conditions that will be used in the actual experiment. Though the elasticity of the wire under horizontal conditions is not ideal, it is still linear, meaning that overtensioning could be a viable solution to this problem.
 
 EXPERIMENT:
 
