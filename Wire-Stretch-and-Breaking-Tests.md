@@ -11,28 +11,30 @@ The plot below shows the total elastic strain of a set of wires. Colored circles
 
 [[images/StretchVsTension_AllData.jpg|Wire breaking stresses|width=350px]][[images/StetchLengthVsTension.jpg|Wire breaking stresses|width=375px]]
 
-The plots below are the results of stretch tests done using both versions of the wire stretch tests. The average Young's Modulus for both of these versions were 247.49 GPa for the horizontal and 154.01 GPa for the vertical test. While both of these numbers are significantly better than earlier tests, they are still very different. It is thought that the difference comes from friction in the cathode fixture prototype, which will exist in the actual experiment when the wires are being tensioned.
+As with the breaking tests, a vertical and horizontal setup was made to observe the stretch under both conditions. The plots below are the results of stretch tests done using both versions of the wire stretch tests. The average Young's Modulus was 247.49 GPa for the horizontal and 154.01 GPa for the vertical test. While both of these numbers are significantly better than earlier tests, they are still very different. The difference most likely comes from friction in the cathode fixture prototype, which will exist in the actual experiment when the wires are being tensioned.
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Stretch%20Test%20Comparison.jpg|Wire breaking stresses|width=650px]]
-
-
 
 EXPERIMENT:
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Set%20Piece%20Front%20View.jpg|Cathode Set-piece Prototype|width=500px]]
 
-The wire begins on the left secured by a set screw, loops around a pulley, goes back through the cathode frame prototype and around another pulley attached to the bucket and is finally led back up and secured into the prototype with another set screw. For the tensile test to be usable, the wire needed to snap at either of the set screws used to hold the ends of the wire in place. This should be the weakest point in the wire, so a snap here would be effective in telling the maximum load of the wire. 
+For the horizontal tests, the wire begins on the left secured by a set screw, loops around a pulley, goes back through the cathode frame prototype and around another pulley attached to the bucket and is finally led back up and secured into the prototype with another set screw. For the tensile test to be usable, the wire needed to snap at either of the set screws used to hold the ends of the wire in place. This should be the weakest point in the wire, so a snap here would be effective in telling the maximum load of the wire. This test was not very good in terms of breaking yields or stretching for several reasons. The way the pulley attached to the bucket was set up, the load was split in two which made the stretch difficult to accurately measure without higher tension, and a higher tension couldn't be attained before the wire would snap. The pulley used to loop the wire back around to the cathode setpiece also provided unwanted friction which made both stretching and breaking results unreliable.
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Far%20Pulley.jpg|Close-up of Pivot Pulley|width=500px]]
 
-Since only one cathode frame prototype was available, for the horizontal test the wire needed to be looped back and attached to the bucket in order to perform the tension tests. The wire was wrapped around this pulley to prevent any kinks from forming in the wire and to minimize any friction that would hinder the effect of the bucket stretching the wire. Unfortunately when solving for the elasticity of the wire after the tension tests we found that the wire was not stretching as much as it should have been, leading us to believe that the pulley used to loop the wire back around to the same cathode frame prototype was providing more friction than expected. This could be remedied with a vertical test instead of this horizontal setup as only the pulley acting as the load would need to be used.
+Since only one cathode frame prototype was available, for the horizontal test the wire needed to be looped back and attached to the bucket in order to perform the tension tests. The wire was wrapped around this pulley to prevent any kinks from forming in the wire and to minimize any friction that would hinder the effect of the bucket stretching the wire. Unfortunately when solving for the elasticity of the wire after the tension tests we found that the wire was not stretching as much as it should have been, leading us to believe that the pulley used to loop the wire back around to the same cathode frame prototype was providing more friction than expected. This was remedied with a vertical test instead of this horizontal setup as only the pulley acting as the load would need to be used.
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Pulley%20Close%20Up.jpg|Close-up of Pulley|width=500px]]
 
-The wire was looped under a second pulley, which was then connected with a much thicker wire to the handle of the bucket used to hold the weights used to perform the experiment. This allows us to attach the weighted bucket to the wire without creating any crimps or weak points in the wire. After passing under the pulley, the wire is led back up to the prototype cathode frame and secured with a set screw. The wire was originally looped several times around the handle of the bucket, but this formed a significantly weaker point than at the set screw due to crimping, leading to the wire snapping at much lower weights than with the pulley set up. 
+The wire was looped under a second pulley, which was then connected with a much thicker wire to the handle of the bucket used to hold the weights used to perform the experiment. This allows us to attach the weighted bucket to the wire without creating any crimps or weak points in the wire, though it does divide the load between both sides of the wire. After passing under the pulley, the wire is led back up to the prototype cathode frame and secured with a set screw. The wire was originally looped several times around the handle of the bucket, but this formed a significantly weaker point than at the set screw due to crimping, leading to the wire snapping at much lower weights than with the pulley set up. Once the breaking tests were done, this looping was used to more accurately measure the stretching as it didn't split the load in two.
+
+RESONANCE STUFF TO GO HERE:
 
 RESULTS:
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
+
+PICTURE OF SIMULATION
 
 This plot shows the distance from each wire where the electric field down the center of the entire region conformed to 90% of the nominal field for that region. Different combinations of wire spacings and diameter were simulated. The data indicates that wire diameter has little (if any) effect on how far the field takes to conform to its nominal value. From this data we can extrapolate that the less space in between wires, the less distance the field takes to reach nominal value, which is consistent when thinking that 0 spacing would be equivalent to a plate.
