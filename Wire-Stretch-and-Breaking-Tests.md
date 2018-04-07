@@ -37,8 +37,9 @@ Because of the discrepancy between the vertical and horizontal stretch tests, a 
 
 PICTURE OF IRL SETUP
 
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
 
-
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
 
 PICTURE OF PLOT
 
