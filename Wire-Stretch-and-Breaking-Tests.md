@@ -1,6 +1,7 @@
 **Zane Miller in Dec17 / Jan18.**
 
-The plot below shows the breaking yield of a sample of wires (California Fine Wire .008095 Stainless Steel 302, CFW2015936) stretched over N cm and affixed to a cathode wire fixture prototype. One end of the wire is set into a cathode-style fixture using steel set-screw, as per the default design. The wire then wraps around a pulley and back, returning through a second hole in the cathode prototype and then hanging vertically down, where it is tied to a bucket into which weights can be loaded.  The total weight at which the wire snapped is recorded. 
+The plot below shows the breaking yield of a sample of wires (California Fine Wire .008095 Stainless Steel 302, CFW2015936) stretched over N cm and affixed to a cathode wire fixture prototype. One end of the wire is set into a cathode-style fixture using steel set-screw, as per the default design. The wire then wraps around a pulley and back, returning through a second hole in the cathode prototype and then hanging vertically down, where it is tied to a bucket into which weights can be loaded.  The total weight at which the wire snapped is recorded.
+
 [[images/WireBreakingHistogram.jpg|Wire breaking stresses|width=500px]]
 
 As with the plot above, the plot below shows the breaking yield of the same sample of wires stretched over a small distance and affixed to the same cathode fixture prototype. The main differences between these tests are that the pulley has been eliminated from this system and the wire is stretched vertically instead of horizontally. The lack of a pulley in this test ensures that all tension is dependent on the wire itself and nothing is lost to friction with the pulley. Setting the experiment up vertically is the best way to simulate the conditions the actual experiment because it eliminates the need for a pulley or other device to secure the wire.
@@ -35,14 +36,17 @@ RESONANCE STUFF TO GO HERE:
 
 Because of the discrepancy between the vertical and horizontal stretch tests, a method to accurately measure the tension between the cathode setpieces is needed. By sending an alternating current through the wire, which is over a magnet, and then sweeping the frequency to find where the wire visibly resonates, we can measure how much tension is between the cathode setpieces relative to what we are actually loading the bucket with. In this way we can still accurately tension the wire to the appropriate levels even though the setpiece provides non-trivial friction.
 
+The formula used is f = 1/2L * sqrt(T/p) where f is the resonance frequency of the wire at that tension, L is the length of the wire, in this case 1.165m, T is the tension and p is the linear density, 0.000248688 for our wire.
+
 The setup for the experiment is shown below:
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20wires%20strung%20up.png|5 Wires Strung Up|width=500px]]
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/close%20up%20of%20plates.png|Close Up of Plates|width=500px]]
 
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/resonating%20wires.png|Resonating Wires|width=500px]]
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Separate.jpg|Resonance Over 5 Runs|width=750px]][[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Average%20with%20SD.jpg|Average Resonance with Error|width=800px]]
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Separate.jpg|Resonance Over 5 Runs|width=750px]][[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Average%20with%20SD.jpg|Average Resonance with Error|width=825px]]
 
 The above plots reaffirm that there is a predictable amount of tension being lost when the wire comes into contact with the cathode setpiece, though it still has a strictly linear relationship. Because of this we should still be able to reliably achieve specific tensions despite losing some to friction by over-tensioning the wire.
 
