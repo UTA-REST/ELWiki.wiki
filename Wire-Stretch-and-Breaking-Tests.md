@@ -35,21 +35,21 @@ RESONANCE STUFF TO GO HERE:
 
 Because of the discrepancy between the vertical and horizontal stretch tests, a method to accurately measure the tension between the cathode setpieces is needed. By sending an alternating current through the wire, which is over a magnet, and then sweeping the frequency to find where the wire visibly resonates, we can measure how much tension is between the cathode setpieces relative to what we are actually loading the bucket with. In this way we can still accurately tension the wire to the appropriate levels even though the setpiece provides non-trivial friction.
 
-PICTURE OF IRL SETUP
+The setup for the experiment is shown below:
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
 
-PICTURE OF PLOT
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Separate.jpg|Resonance Over 5 Runs|width=500px]]
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Separate.jpg|Resonance Over 5 Runs|width=750px]][[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Average%20with%20SD.jpg|Average Resonance with Error|width=800px]]
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Average%20with%20SD.jpg|Average Resonance with Error|width=750px]]
+The above plots reaffirm that there is a predictable amount of tension being lost when the wire comes into contact with the cathode setpiece, though it still has a strictly linear relationship. Because of this we should still be able to reliably achieve specific tensions despite losing some to friction by over-tensioning the wire.
+
 
 RESULTS:
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=750px]]
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
 
 PICTURE OF SIMULATION
 
