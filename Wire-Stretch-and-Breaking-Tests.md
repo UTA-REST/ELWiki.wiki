@@ -45,11 +45,11 @@ PICTURE OF PLOT
 
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Separate.jpg|Resonance Over 5 Runs|width=500px]]
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Average%20with%20SD.jpg|Average Resonance with Error|width=500px]]
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/5%20Runs%20Resonance%20Average%20with%20SD.jpg|Average Resonance with Error|width=750px]]
 
 RESULTS:
 
-[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=750px]]
 
 PICTURE OF SIMULATION
 
