@@ -33,9 +33,12 @@ The wire was looped under a second pulley, which was then connected with a much 
 
 RESONANCE STUFF TO GO HERE:
 
-Because of the discrepancy between the vertical and horizontal stretch tests, a method to accurately measure the tension between the cathode setpieces is needed. By sending an alternating current through the wire, which will be over a magnet, and then sweeping the frequency to find where the wire visibly resonates, we can measure how much tension is between the cathode setpieces relative to what we are actually loading the bucket with. In this way we can still accurately tension the wire to the appropriate levels even though the setpiece provides non-trivial friction.
+Because of the discrepancy between the vertical and horizontal stretch tests, a method to accurately measure the tension between the cathode setpieces is needed. By sending an alternating current through the wire, which is over a magnet, and then sweeping the frequency to find where the wire visibly resonates, we can measure how much tension is between the cathode setpieces relative to what we are actually loading the bucket with. In this way we can still accurately tension the wire to the appropriate levels even though the setpiece provides non-trivial friction.
 
 PICTURE OF IRL SETUP
+
+
+
 
 PICTURE OF PLOT
 
