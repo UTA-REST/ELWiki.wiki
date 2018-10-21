@@ -53,6 +53,8 @@ The above plots reaffirm that there is a predictable amount of tension being los
 
 RESULTS:
 
+[[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/3%20Spacings%20Max%20E%20Final%20Plot%20For%20Paper.jpg|Max Field Strength Vs. Wire Diameter Plot|width=500px]]
+
 [[https://raw.githubusercontent.com/UTA-REST/ELWiki/master/Wire%20Conformity%20Plot.png|Field Conformity Plot|width=500px]]
 
 PICTURE OF SIMULATION
