@@ -4,7 +4,7 @@
 * Hang Cathode from 4 hooks on metal frame
 * Check cathode is touching all 4 hooks and is relatively level
 
-![Cathode frame dimensions](https://drive.google.com/file/d/1Zyvi28J5oTEZZ4NS5Rw-TPXhR2zW6vNA/view?usp=sharing)
+![Cathode frame dimensions](https://github.com/UTA-REST/ELWiki/blob/master/cathodeframedimensions.jpg)
 
 ## Initial hardware install
 * Put ball bearing in every edge hole
