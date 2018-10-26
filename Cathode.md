@@ -11,7 +11,7 @@
 * Follow with set screw 
 * Screw set screw in until flush with edge of ring
 
-[[https://drive.google.com/file/d/1Zyvi28J5oTEZZ4NS5Rw-TPXhR2zW6vNA/view?usp=sharing|Section view of Cathode fram with hardware installed |width=500px]]
+[[https://drive.google.com/file/d/1Zyvi28J5oTEZZ4NS5Rw-TPXhR2zW6vNA/view?usp=sharing|Section view of Cathode frame with hardware installed |width=500px]]
 
 ## Stringing
 * Use magnifying glass to check for defects/dirt on first ~20cm of wire 
@@ -20,7 +20,7 @@
 * Clamp wire to wire stand
 * Cut wire on proper side of banana clip so wire spool doesn’t unravel
 
-[[https://drive.google.com/open?id=1YiByFbu5o1mi9oyhmQWQK7K3vqMsqJVo|Wire stand with bolt going through middle of spool to prevent slipping of the spool, and a banana clip to hold the wire with moderate tension. |width=500px]]
+[[https://github.com/UTA-REST/ELWiki/blob/master/wirestand.jpg|Wire stand with bolt going through middle of spool to prevent slipping of the spool, and a banana clip to hold the wire with moderate tension. |width=500px]]
 * Use magnifying glass to check for defects/dirt on wire
 * Feed through other side of frame
 * Tie to .45lb weight through rubber grommet
