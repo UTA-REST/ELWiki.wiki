@@ -26,7 +26,7 @@
 * Tie to .45lb weight through rubber grommet
 * Weights alternate every other wire which side they’re hanging from so weights are distributed all around the frame
 
-[[https://drive.google.com/open?id=1YiByFbu5o1mi9oyhmQWQK7K3vqMsqJVo|Sanmitra (left) and Zane (right) stringing wires on Cathode with weights alternating sides around ring. |width=500px]]
+[[https://github.com/UTA-REST/ELWiki/blob/master/Stringing.jpg|Sanmitra (left) and Zane (right) stringing wires on Cathode with weights alternating sides around ring. |width=500px]]
 
 ## Final check for defects in wires
 * Follow light reflections on wire by eye. If any strand reflects differently then it is replaced
