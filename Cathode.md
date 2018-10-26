@@ -31,7 +31,7 @@
 ## Final check for defects in wires
 * Follow light reflections on wire by eye. If any strand reflects differently then it is replaced
 
-[[https://drive.google.com/open?id=1YiByFbu5o1mi9oyhmQWQK7K3vqMsqJVo|Light reflections on wires showing even, non-defected wires in those locations. |width=500px]]
+[[https://github.com/UTA-REST/ELWiki/blob/master/ReflectionCheck.jpg|Light reflections on wires showing even, non-defected wires in those locations. |width=500px]]
 
 ## Securing wires
 * Leave weight hanging for 1 week so wire stretch can occur
